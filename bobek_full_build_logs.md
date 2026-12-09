@@ -1,16 +1,18 @@
 # Bobek T'ong
 
 Class: Monk
+Subclass: Warrior of Mercy
 Species: Human
 Gender: Male
 Background: Guide
 Alignment: Lawful Neutral (in accordance to Monk's Virtues, see below)
-Level: 2
+Level: 3
 
-## Max Hit Points: 15,  Hit Dice: 1D8 x 2 (per monk level)
+## Max Hit Points: 21,  Hit Dice: 1D8 x 3 (per monk level)
 
 Level 1: Base HP of 8, +1 Con => 9
 Level 2: Level 1: 9, +5 fixed hp per class, +1 Con => 15
+Level 3: Level 2: 15, +5 fixed hp per class, +1 Con => 21
 
 See page 42 for table of fixed hp per class.
 
@@ -32,15 +34,15 @@ Monk Class Feature: Unarmored Defense: 10 + Wis: 3 + Dex: 3 = 16  (pg 101)
 | **Wisdom**         | 16    | +3       |
 | Charisma           |  8    | -1       |
 
-| Other Attribute      | Value           |
-|----------------------|-----------------|
-| Initiative           | +3              |
-| Passive Perception   | 15              |
-| Speed                | 40ft            |
-| Size                 | Medium, 5' 7"   |
-| Spellcasting ability | Wisdom          |
-| Spellsave DC         | 8, +3, +2       |
-| Spellsave DC         | n/a, but +3, +2 |
+| Other Attribute        | Value           |
+|------------------------|-----------------|
+| Initiative             | +3              |
+| Passive Perception     | 15              |
+| Speed                  | 40ft            |
+| Size                   | Medium, 5' 7"   |
+| Spellcasting ability   | Wisdom          |
+| Spellsave DC           | 8, +3, +2       |
+| Spellsave attack bonus | n/a, but +3, +2 |
 
 | Saving Throws              | Modifier |
 |----------------------------|----------|
@@ -126,10 +128,10 @@ Initiative: gains dexterity modifier
 | Athletics       | None  | Str  | +1    | Climb, jump, swim, shove, or grapple   |
 | Deception       | None  | Cha  | -1    | Lie convincingly or mislead            |
 | History         | Pro   | Int  | +0 +2 | Recall lore about events and peoples   |
-| Insight         | None  | Wis  | +3    | Read intentions, detect lies           |
+| Insight         | Pro   | Wis  | +3 +2 | Read intentions, detect lies           |
 | Intimidation    | None  | Cha  | -1    | Threaten, cow, or coerce               |
 | Investigation   | None  | Int  | +0    | Deduce from clues, search, analyze     |
-| Medicine        | None  | Wis  | +3    | Stabilize, diagnose, treat wounds      |
+| Medicine        | Pro   | Wis  | +3 +2 | Stabilize, diagnose, treat wounds      |
 | Nature          | Pro   | Int  | +0 +2 | Recall lore about terrain and plants   |
 | Perception      | Pro   | Wis  | +3 +2 | Spot, hear, or otherwise notice        |
 | Performance     | None  | Cha  | -1    | Entertain an audience                  |
@@ -150,18 +152,25 @@ Initiative: gains dexterity modifier
   - Survival proficiency is from my background as a Guide
   - Animal Handling proficiency from my Skilled Feat
   - Nature proficiency from my Skilled Feat
+- Level 3 notes:
+  - Insight proficiency from Implements of Mercy subclass ability.
+  - Medicine proficiency from Implements of Mercy subclass ability.
 
 ## Tools Proficiency
 
-| Tool Proficency         | Ability | Page | Notes                                       |
-|-------------------------|---------|------|---------------------------------------------|
-| Calligrapher's Supplies | Dex +3  | 220  | Write with Flurishes, stops forgery (DC 15) |
-| Painter's Supplies      | Dex +3  | 220  | Paint a recognizable picture (DC 10)        |
-| Cartographer's Tools    | Wis +3  | 220  | Draft a map of a small area (DC 15)         |
+| Tool Proficency         | Ability | Page | Notes                                        |
+|-------------------------|---------|------|----------------------------------------------|
+| Calligrapher's Supplies | Dex +3  | 220  | Write with Flurishes, stops forgery (DC 15)  |
+| Herbalism Kit           | Int +0  | 221  | identify plants (DC 10), craft various items |
+| Painter's Supplies      | Dex +3  | 221  | Paint a recognizable picture (DC 10)         |
+| Cartographer's Tools    | Wis +3  | 220  | Draft a map of a small area (DC 15)          |
 
-- Calligrapher's Supplies because of my background as a Monk.
-- Painter's Supplies proficiency because of my Skilled Feat.
-- Cartographer's Tools proficiency because of my background as a Guide.
+- Level 1 notes:
+  - Calligrapher's Supplies because of my background as a Monk.
+  - Painter's Supplies proficiency because of my Skilled Feat.
+  - Cartographer's Tools proficiency because of my background as a Guide.
+- Level 3 notes:
+  - Herbalism Kit proficiency from Implements of Mercy subclass ability.
 
 ## Feats
 
@@ -181,7 +190,7 @@ Initiative: gains dexterity modifier
 ```
 Monk class is on page 101
 Hit Point Die 1D8 per monk level.
-Focus Points: 2
+Focus Points: 3
 Saving throw Proficencies: Strength and Dexterity
 Speed: 40 ft
 Skill Proficency: Acrobatics and History
@@ -263,6 +272,43 @@ so, roll your Martial Arts die, and regain a number of Hit Points equal to your
 Monk level plus the number rolled. Once you use this feature, you can’t use it
 again until you finish a Long Rest.
 
+**Level 3: Deflect Attacks**
+
+When an attack roll hits you and its damage includes Bludgeoning, Piercing, or
+Slashing damage, you can take a Reaction to reduce the attack’s total damage
+against you. The reduction equals 1d10 plus your Dexterity modifier and Monk
+level.
+
+If you reduce the damage to 0, you can expend 1 Focus Point to redirect some of
+the attack’s force. If you do so, choose a creature you can see within 5 feet
+of yourself if the attack was a melee attack or a creature you can see within
+60 feet of yourself that isn’t behind Total Cover if the attack was a ranged
+attack. That creature must succeed on a Dexterity saving throw or take damage
+equal to two rolls of your Martial Arts die plus your Dexterity modifier. The
+damage is the same type dealt by the attack.
+
+**Level 3: Monk Subclass - Warrior of Mercy**
+
+Manipulate Forces of Life and Death: These Monks are wandering Physicians, but
+they bring a swift end to their enemies.
+
+**Level 3: Hands of Harm**
+Once per turn When you hit a creature with an Unarmed Strike and deal damage,
+you can expend one focus point to deal extra Necrotic damage equal to one roll
+of your Martial Arts die and your Wisdom Modifier.
+
+**Level 3: Hands of Healing**
+As a Magic Action, you can expend 1 focus point to touch a creatur and restore
+a number of hit points equal to a roll of your Martial Arts die and your Wisdom
+Modifier.
+
+When you use your Flurry of Blows, you can replace one of the Unarmed Strikes
+with a use of this feature without expending a Focus Point for the healing.
+
+**Level 3: Implements of Mercy**
+You gain proficiency in the Insight and Medicine skills and proficiency with
+the Herbalism Kit.
+
 ## Personal Inventory
 - Traveler's Cloths
 - Bobek's Magical Journal (see below)
@@ -282,6 +328,8 @@ again until you finish a Long Rest.
   - Painter's Supplies (watercolor, travel set) (pg 221)
   - Cartographer's tools (pg 202)
   - Calligrapher's Supplies (pg 220)
+  - Book "Means and Methods of Living" from the Criptwalker collection (Tavern
+    puzzle)
   - Coin pouch with: 45 gp
 
 Note: Either before or at the start of combat, Bobek will often use an action
