@@ -5,11 +5,14 @@ Species: Human
 Gender: Male
 Background: Guide
 Alignment: Lawful Neutral (in accordance to Monk's Virtues, see below)
-Level: 1
+Level: 2
 
-## Max Hit Points: 9,  Hit Dice: 1D8 (per monk level)
+## Max Hit Points: 15,  Hit Dice: 1D8 x 2 (per monk level)
 
-Level 1: Base HP of 8, +1 Constitution => 9
+Level 1: Base HP of 8, +1 Con => 9
+Level 2: Level 1: 9, +5 fixed hp per class, +1 Con => 15
+
+See page 42 for table of fixed hp per class.
 
 Hit Points are discussed on page 27, 28, and 40 of player's handbook.
 Hit Dice are discussed on page 41 of player's handbook.
@@ -33,7 +36,7 @@ Monk Class Feature: Unarmored Defense: 10 + Wis: 3 + Dex: 3 = 16  (pg 101)
 |----------------------|-----------------|
 | Initiative           | +3              |
 | Passive Perception   | 15              |
-| Speed                | 30ft            |
+| Speed                | 40ft            |
 | Size                 | Medium, 5' 7"   |
 | Spellcasting ability | Wisdom          |
 | Spellsave DC         | 8, +3, +2       |
@@ -178,9 +181,9 @@ Initiative: gains dexterity modifier
 ```
 Monk class is on page 101
 Hit Point Die 1D8 per monk level.
-Focus Points: 0
+Focus Points: 2
 Saving throw Proficencies: Strength and Dexterity
-Speed: 30 ft
+Speed: 40 ft
 Skill Proficency: Acrobatics and History
 Weapon Proficiencies:
   - Simple Weapons
@@ -220,11 +223,53 @@ modifier to determine the save DC.
 While you aren’t wearing armor or wielding a Shield, your base Armor Class
 equals 10 plus your Dexterity and Wisdom modifiers.
 
+**Level 2: Monk's Focus**
+
+Your focus and martial training allow you to harness a well of extraordinary
+energy within yourself. This energy is represented by Focus Points. Your Monk
+level determines the number of points you have, as shown in the Focus Points
+column of the Monk Features table.
+
+You can expend these points to enhance or fuel certain Monk features. You start
+knowing three such features: Flurry of Blows, Patient Defense, and Step of the
+Wind, each of which is detailed below. When you expend a Focus Point, it is
+unavailable until you finish a Short or Long Rest, at the end of which you
+regain all your expended points.
+
+Some features that use Focus Points require your target to make a saving throw.
+The save DC equals 8 plus your Wisdom modifier and Proficiency Bonus.
+
+**Flurry of Blows**: You can expend 1 Focus Point to make two Unarmed Strikes
+as a Bonus Action.
+
+**Patient Defense**: You can take the Disengage action as a Bonus Action.
+Alternatively, you can expend 1 Focus Point to take both the Disengage and the
+Dodge actions as a Bonus Action.
+
+**Step of the Wind**: You can take the Dash action as a Bonus Action.
+Alternatively, you can expend 1 Focus Point to take both the Disengage and Dash
+actions as a Bonus Action, and your jump distance is doubled for the turn.
+
+**Level 2: Unarmored Movement**
+
+Your speed increases by 10 feet while you aren’t wearing armor or wielding a
+Shield. This bonus increases when you reach certain Monk levels, as shown on
+the Monk Features table.
+
+**Level 2: Uncanny Metabolism**
+
+When you roll Initiative, you can regain all expended Focus Points. When you do
+so, roll your Martial Arts die, and regain a number of Hit Points equal to your
+Monk level plus the number rolled. Once you use this feature, you can’t use it
+again until you finish a Long Rest.
+
 ## Personal Inventory
 - Traveler's Cloths
 - Bobek's Magical Journal (see below)
 - Water skin (about 1 liter)
 - coin pouch with: 5 gp
+- Shortsword: 1d6 piercing + 1D4 psychic damage (from fight on stage)
+- Shortsword: 1d6 piercing + 1D4 psychic damage (from fight on stage)
 
 - Explorer's Pack, containing:
   - Traveler's Cloths (extra set)
